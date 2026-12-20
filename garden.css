@@ -1889,6 +1889,7 @@ body:has(#page-make dialog[open]){overflow:hidden}
 .lib-marked:after{content:'';position:absolute;left:63.5%;top:65%;width:3%;height:20%;border:2px solid #a53b23;border-radius:18px;transform:rotate(-1deg);box-shadow:0 0 0 1px #fff8;pointer-events:none}
 #lib-holder.lib-marked:after{border-width:1px}
 #lib-cap{margin-top:12px;color:#485345;font:14px/1.8 var(--sans)}
+#lib-cap a{display:inline-block;vertical-align:top;max-width:100%;overflow-wrap:anywhere}
 #lib-switch{display:flex;justify-content:center;gap:12px;padding-top:10px}
 #lib-switch button{padding:7px 9px;border:1px solid var(--line);font:14px/1.5 var(--sans)}
 #lib-switch button[aria-pressed=true]{border-color:var(--moss);color:var(--paper);background:var(--moss)}
